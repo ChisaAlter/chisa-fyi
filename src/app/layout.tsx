@@ -1,39 +1,11 @@
 import type { Metadata } from "next";
-import { DM_Mono, Inter, Noto_Sans_SC, Noto_Serif_SC } from "next/font/google";
 import "./globals.css";
-
-const dmMono = DM_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  variable: "--font-dm-mono",
-  display: "swap",
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-const notoSansSc = Noto_Sans_SC({
-  weight: ["400", "500", "600"],
-  variable: "--font-noto-sans-sc",
-  display: "swap",
-  preload: false,
-});
-
-const notoSerifSc = Noto_Serif_SC({
-  weight: ["600", "700"],
-  variable: "--font-noto-serif-sc",
-  display: "swap",
-  preload: false,
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://chisa.fyi"),
   title: "ChisaAlter — chisa.fyi",
-  description: "Programmer / Games / Anime / AI Agent — Personal homepage of ChisaAlter.",
+  description:
+    "Programmer / Games / Anime / AI Agent — Personal homepage of ChisaAlter.",
   alternates: {
     canonical: "https://chisa.fyi",
   },
@@ -69,11 +41,19 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      translate="no"
-      className={`notranslate ${dmMono.variable} ${inter.variable} ${notoSansSc.variable} ${notoSerifSc.variable}`}
-    >
+    <html lang="en" translate="no" className="notranslate">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@600;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
