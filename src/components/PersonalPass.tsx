@@ -56,8 +56,8 @@ export function PersonalPass({
     img.crossOrigin = "anonymous";
     img.onload = () => {
       if (cancelled) return;
-      const w = 248;
-      const h = 298;
+      const w = 228;
+      const h = 274;
       const canvas = document.createElement("canvas");
       canvas.width = w;
       canvas.height = h;

@@ -389,18 +389,18 @@ body.is-hovering-ui .crop--br {
 }
 
 /* =============================================================================
-   MAIN 2-COLUMN PERSONAL HOMEPAGE SHEET (Gently Stretched v9 Proportions)
+   MAIN 2-COLUMN PERSONAL HOMEPAGE SHEET (Exact v7 Proportions)
    ============================================================================= */
 .sheet-grid {
   position: relative;
   z-index: 10;
-  max-width: 1420px;
+  max-width: 1320px;
   min-height: calc(100vh - 52px);
   margin: 0 auto;
   padding: 10px clamp(26px, 5vw, 72px) 40px;
   display: grid;
   grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-  gap: clamp(44px, 6.4vw, 108px);
+  gap: clamp(36px, 5.6vw, 88px);
   align-items: center;
 }
 
@@ -416,7 +416,7 @@ body.is-hovering-ui .crop--br {
 
 .lanyard-rig {
   width: 100%;
-  max-width: 656px;
+  max-width: 616px;
   position: relative;
   padding-top: 70px;
   transform-origin: 50% 0%;
@@ -439,7 +439,7 @@ body.is-hovering-ui .crop--br {
   background: rgba(238, 234, 228, 0.94);
   backdrop-filter: blur(4px);
   border: 1px solid var(--ink);
-  padding: 16px 22px 22px;
+  padding: 16px 20px 20px;
   position: relative;
   box-shadow: 7px 7px 0 var(--ink-12);
   cursor: grab;
@@ -477,19 +477,19 @@ body.is-hovering-ui .crop--br {
 
 .pass-body {
   display: grid;
-  grid-template-columns: 248px minmax(0, 1fr);
-  gap: 24px;
+  grid-template-columns: 228px minmax(0, 1fr);
+  gap: 22px;
   align-items: stretch;
 }
 
 /* =============================================================================
-   3D DIFFERENTIAL HOLOGRAPHIC FOIL PORTRAIT STAGE (248 × 298px)
+   3D DIFFERENTIAL HOLOGRAPHIC FOIL PORTRAIT STAGE (228 × 274px)
    ============================================================================= */
 .holo-stage {
   position: relative;
-  width: 248px;
-  height: 298px;
-  perspective: 840px;
+  width: 228px;
+  height: 274px;
+  perspective: 820px;
   cursor: pointer;
   touch-action: none;
   --rx: 2.5deg;
@@ -736,7 +736,7 @@ body.is-hovering-ui .crop--br {
 .pass-name {
   display: inline-block;
   font-family: var(--font-serif);
-  font-size: clamp(29px, 2.75vw, 37px);
+  font-size: clamp(27px, 2.6vw, 34px);
   font-weight: 700;
   line-height: 1.08;
   letter-spacing: 0.02em;
@@ -894,7 +894,7 @@ body.is-hovering-ui .crop--br {
 
 /* Interactive English Interests Line */
 .pass-bio {
-  max-width: 656px;
+  max-width: 616px;
   font-family: var(--font-mono);
   font-size: 13.5px;
   letter-spacing: 0.06em;
@@ -1010,7 +1010,7 @@ body.is-hovering-ui .crop--br {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 564px;
+  min-height: 556px;
   padding-top: 18px;
   gap: 20px;
 }
